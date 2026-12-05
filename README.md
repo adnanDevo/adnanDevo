@@ -77,11 +77,16 @@ zwischen Berliner Supermärkten.
 ## Aktuelle Lernziele
 
 Bis zum Praktikumsbeginn erweitere ich meine Kenntnisse
-im Rahmen der Umschulung unter anderem in folgenden Bereichen:
+im Rahmen der Umschulung in folgenden Bereichen:
 
-- Java und Spring Boot
+- Java mit Spring Boot
+- DevOps, CI/CD und Deployment
 - Linux
-- IT-Projektmanagement und Scrum
-- Netzwerktechnik und IT-Sicherheit
 - App-Entwicklung
-- Künstliche Intelligenz
+- Netzwerktechnik
+- Datenschutz und IT-Sicherheit
+- IT-Projektmanagement
+- Scrum und agiles Projektmanagement
+- Git-Versionsverwaltung
+- Projektdokumentation
+- Künstliche Intelligenz (vierwöchiges Praxisprojekt)
